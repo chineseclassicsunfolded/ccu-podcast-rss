@@ -16,6 +16,25 @@
     <itunes:image href="https://chineseclassicsunfolded.github.io/ccu-podcast-rss/covers/show_cover.png" />
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
-
+    <item>
+      <title>EP01 Why Others' Opinions Control You — Zhuangzi and Laozi on Freedom from Approval</title>
+      <description><![CDATA[<p>Ever lie awake replaying a brief silence in a meeting or a friend's cool glance, wondering if you said something wrong? Over two millennia ago, Laozi and Zhuangzi pointed out something startling: what drains us most isn't only criticism, but the very praise we crave.</p>
+<p>In this episode, we explore Laozi's counterintuitive warning that being favoured places you in a subordinate position, meet Zhuangzi's Song Rongzi who drew a clear line between inner integrity and outer labels—yet still stumbled into defensive pride—and hear why Liezi fled home in alarm after humble soup stalls served him for free. True freedom isn't becoming cold or bulletproof; it begins the day you treasure your own peace of mind too much to trade it for a fleeting glance.</p>
+<p>Classical Sources & References:</p>
+<p>・Daodejing, Chapter 13 (with Wang Bi's Commentary, Heshang Gong, Shi Deqing, and Mawangdui/Guodian manuscripts)</p>
+<p>・Zhuangzi, "Free and Easy Wandering" (Song Rongzi) & "Lie Yukou" (with Guo Xiang & Cheng Xuanying)</p>
+<p>・Modern scholarship: Chen Guying, Lou Yulie, and Fu Peirong</p>
+<p>Want to explore the detailed classical discussions behind this episode? Join our Patreon as a paid member to receive the academic research paper PDF and mind map, and uncover the deeper logic behind the text (free membership available for students):</p>
+<p>Patreon: <a href="https://www.patreon.com/ChineseClassicsUnfolded">https://www.patreon.com/ChineseClassicsUnfolded</a></p>
+<p>Support Chinese Classics Unfolded with a coffee to keep exploring the classics:</p>
+<p>Ko-fi: <a href="https://ko-fi.com/chineseclassicsunfolded">https://ko-fi.com/chineseclassicsunfolded</a></p>
+<p>Buy Me a Coffee: <a href="https://buymeacoffee.com/chineseclae/e/607511">https://buymeacoffee.com/chineseclae/e/607511</a></p>
+<p>#ChinesePhilosophy #Daoism #AncientWisdom #PeoplePleasing #ChineseClassicsUnfolded</p>]]></description>
+      <enclosure url="https://github.com/chineseclassicsunfolded/ccu-podcast-rss/releases/download/ep01/ep01_en.mp3" length="10236820" type="audio/mpeg" />
+      <guid isPermaLink="false">ccu-ep01-en</guid>
+      <pubDate>Wed, 16 Dec 2026 14:12:57 +0000</pubDate>
+      <itunes:duration>07:06</itunes:duration>
+      
+    </item>
   </channel>
 </rss>
