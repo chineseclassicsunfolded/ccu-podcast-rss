@@ -8,7 +8,7 @@ REPO_NAME = "ccu-podcast-rss"
 BASE_PAGES_URL = f"https://{GITHUB_USER}.github.io/{REPO_NAME}"
 OWNER_EMAIL = "chineseclassicsunfolded@gmail.com"  # <-- 請改為你的真實 Email（收 Spotify 驗證碼用）
 
-COVER_URL = f"{BASE_PAGES_URL}/covers/show_cover.jpg"
+COVER_URL = f"{BASE_PAGES_URL}/covers/show_cover.png"
 
 SHOWS = {
     "en": {
