@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Chinese Classics Unfolded</title>
+    <link>https://www.youtube.com/@chineseclassicsunfolded</link>
+    <atom:link href="https://chineseclassicsunfolded.github.io/ccu-podcast-rss/en.xml" rel="self" type="application/rss+xml" />
+    <description>Exploring how ancient Chinese philosophy responds to modern life.</description>
+    <language>en-gb</language>
+    <itunes:author>Chinese Classics Unfolded</itunes:author>
+    <itunes:owner>
+      <itunes:name>Chinese Classics Unfolded</itunes:name>
+      <itunes:email>chineseclassicsunfolded@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://chineseclassicsunfolded.github.io/ccu-podcast-rss/covers/show_cover.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+
+  </channel>
+</rss>

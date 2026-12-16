@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>解讀中國經典｜粵語</title>
+    <link>https://www.youtube.com/channel/UC1v5Blft7mdDegExFsPDv5A</link>
+    <atom:link href="https://chineseclassicsunfolded.github.io/ccu-podcast-rss/zh-hk.xml" rel="self" type="application/rss+xml" />
+    <description>以廣東話細說中國經典古籍，回應現代人嘅生活煩惱。</description>
+    <language>zh-hk</language>
+    <itunes:author>解讀中國經典</itunes:author>
+    <itunes:owner>
+      <itunes:name>解讀中國經典</itunes:name>
+      <itunes:email>chineseclassicsunfolded@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://chineseclassicsunfolded.github.io/ccu-podcast-rss/covers/show_cover.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+
+  </channel>
+</rss>
