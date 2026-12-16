@@ -1,0 +1,30 @@
+name: Auto Publish Trilingual Podcast RSS
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    paths:
+      - "episodes/**/*.json"
+      - "build_feed.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generate Trilingual RSS Feeds
+        run: python build_feed.py
+      - name: Commit & Push if changed
+        run: |
+          git config user.name "Podcast Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/*.xml
+          git diff --staged --quiet || (git commit -m "Update trilingual RSS feeds" && git push)
